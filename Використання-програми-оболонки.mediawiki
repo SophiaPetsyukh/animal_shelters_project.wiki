@@ -1,4 +1,5 @@
 https://petpy.readthedocs.io/en/latest/api.html
+
 Приклади використання деяких методів наведені у модулі petpy_example.py
 
 Методи, якими можна доступатися до інформації:
