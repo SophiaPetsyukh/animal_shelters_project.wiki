@@ -3,5 +3,15 @@
 ===Нефункціональні вимоги до програми, яка буде розроблятися===
 
 ===Опис даних, які буде отримувати програма===
+API, яким я буду користуватися повертає дані у двох форматах - JSON та XML. Програма-оболонка дозволяє мені вказувати у параметрах методів формат даних, який я хочу отримати. Для зручності обробляння інформації я буду використовувати лише формат JSON.
+
+'''Методи, якими я буду користуватися; інформація, яку вони дають та вигляд цієї інформації:'''
+*breed_list([animal], [outputformat='json'], [return_df=False]) - повертає список порід для певної тварини;
+**інформація повертається у вигляді JSON словника
+**структура словника: {'@encoding':___, '@version':___, 'petfinder': {'@xmlns:xsi':___, 'breeds': {'breed': [{'$t':___}, {'$t':___}], '@animal:___}, 'header':___ {'timestamp': {'$t':___}, 'status': {'message': {___}, 'code': {'$t':___}}, 'version': {___}}, '@xsi:noNamespaceSchemaLocation':___}}
+*pet_find([location], [animal=None], [breed=None], [size=None], [sex=None], [age=None], [offset=None], [count=None], [pages=None], [output=None], [outputformat='json'], [return_df=False)]- повертає інформацію про тварин, які попадають під задані критерії в параметрах;
+**інформація повертається у вигляді JSON словника;
+**стуктура словника: {'@encoding':___, '@version':___, 'petfinder': {'@xmlns:xsi':___, 'lastOffset': {'$t':___}, 'pets': {'pet': {'options': {'option': [{'$t':___}, {'$t':___}...]}, 'status': {'$t':___}, 'contact': {'phone':___, 'state': {'$t':___}, 'address2': {___}, 'email': {'$t':___}, 'city': {'$t':___}, 'zip': {'$t':___}, 'fax': {___}, 'address1': {___}}, 'age': {'$t':___}, 'size': {'$t':___}, 'media': {'photos': {'photo': [{'size':___, '$t':___, '@id':___}...]}}, 'id': {'$t':___}, 'shelterPetID': {___}, 'breeds': {'breed': {'$t':___}}, 'name': {'$t':___}, 'sex': {'$t':___}, 'description': {'$t':___}, 'mix': {'$t':___}, 'shelterID': {'$t':___}, 'lastUpdate': {'$t':___}, 'animal': {'$t':___}}}, 'header':___ {'timestamp': {'$t':___}, 'status': {'message': {___}, 'code': {'$t':___}}, 'version': {___}}, '@xsi:noNamespaceSchemaLocation':___}} 
+
 
 ===Можливості модулів, пакунків модулів, бібліотек, які будуть використовуватися для роботи з даними у програмі, що проектується.===
