@@ -86,4 +86,3 @@ https://petpy.readthedocs.io/en/latest/api.html
 *shelters_get([shelterId], [outputformat='json'], [return_df=False]) - повертає інформацію про декілька притулків за заданим списком ID-номерів;
 *shelter_getPets([shelterId], [status=None], [offset=None], [count=None], [output=None], [pages=None], [outputformat='json'], [return_df=False]) - повертає інформацію про тварин у певному притулку за заданим ID-номером притулку;
 *shelter_listByBreed([animal], [breed], [offset=None], [count=None], [pages=None], [outputformat='json'], [return_df=False]) - повертає інформацію про ID-номери притулків з тваринами певної породи.
-=== ===
