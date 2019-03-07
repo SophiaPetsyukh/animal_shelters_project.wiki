@@ -80,9 +80,9 @@ https://petpy.readthedocs.io/en/latest/api.html
 *pet_find([location], [animal=None], [breed=None], [size=None], [sex=None], [age=None], [offset=None], [count=None], [pages=None], [output=None], [outputformat='json'], [return_df=False) - повертає інформацію про тварин, які попадають під задані критерії в параметрах;
 *pet_get([petId], [outputformat='json'], [return_df=False]) - повертає інформацію про одну тварину за заданим ID-номером;
 *pets_get([petId], [outputformat='json'], [return_df=False]) - повертає інформацію про декількох тваринок за заданим списком ID-номерів;
-*pet_getRandom([animal=None], [breed=None], [size=None], [sex=None], [location=None], [shelterId=None], [records=None], [output=None], [outputformat='json'], [return_df=False]) - повертає інформацію про рандомно вибрану тваринку;
+*pet_get_random([animal=None], [breed=None], [size=None], [sex=None], [location=None], [shelterId=None], [records=None], [output=None], [outputformat='json'], [return_df=False]) - повертає інформацію про рандомно вибрану тваринку;
 *shelter_find([location], [name=None], [offset=None], [count=None], [pages=None], [outputformat='json'], [return_df=False]) - повертає інформацію про притулки, які попадають під задані критерії в параметрах;
 *shelter_get([shelterId], [outputformat='json'], [return_df=False]) - повертає інформацію про один притулок за заданим ID-номером;
 *shelters_get([shelterId], [outputformat='json'], [return_df=False]) - повертає інформацію про декілька притулків за заданим списком ID-номерів;
-*shelter_getPets([shelterId], [status=None], [offset=None], [count=None], [output=None], [pages=None], [outputformat='json'], [return_df=False]) - повертає інформацію про тварин у певному притулку за заданим ID-номером притулку;
-*shelter_listByBreed([animal], [breed], [offset=None], [count=None], [pages=None], [outputformat='json'], [return_df=False]) - повертає інформацію про ID-номери притулків з тваринами певної породи.
+*shelter_get_pets([shelterId], [status=None], [offset=None], [count=None], [output=None], [pages=None], [outputformat='json'], [return_df=False]) - повертає інформацію про тварин у певному притулку за заданим ID-номером притулку;
+*shelter_list_by_breed([animal], [breed], [offset=None], [count=None], [pages=None], [outputformat='json'], [return_df=False]) - повертає інформацію про ID-номери притулків з тваринами певної породи.
