@@ -125,7 +125,9 @@ API, яким я буду користуватися повертає дані �
 *flask дає дуже багато різних можливостей, з якими я буду розбиратися в ході розроблення проекту. Тому цей пункт ще буде доповнюватися.
 
 3. petpy
-Приклад використання можна побачити у модулі petpy_example.py
+
+Приклад використання можна побачити у модулі petpy_example.py.
+
 Методи, якими можна доступатися до інформації:
 *breed_list([animal], [outputformat='json'], [return_df=False]) - повертає список порід для певної тварини;
 *pet_find([location], [animal=None], [breed=None], [size=None], [sex=None], [age=None], [offset=None], [count=None], [pages=None], [output=None], [outputformat='json'], [return_df=False)]- повертає інформацію про тварин, які попадають під задані критерії в параметрах;
